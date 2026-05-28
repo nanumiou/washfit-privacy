@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WashFit - 개인정보처리방침 (Privacy Policy)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #334155;
+            --bg-gradient: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --text-main: #0f172a;
+            --text-sub: #475569;
+            --border-color: rgba(15, 23, 42, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 12px;
+            letter-spacing: -0.03em;
+        }
+
+        .last-updated {
+            color: var(--text-sub);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-sub);
+        }
+
+        .data-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .data-card h3 {
+            font-size: 1rem;
+            margin-bottom: 12px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 10px;
+            color: var(--text-sub);
+            font-size: 0.95rem;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .highlight-box {
+            background: #f8fafc;
+            padding: 24px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            margin: 24px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.8rem;
+            color: var(--text-sub);
+        }
+
+        .contact-box {
+            background: #f1f5f9;
+            padding: 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        /* Multi-language Support */
+        [lang="ko"] .en-content {
+            display: none !important;
+        }
+
+        [lang="en"] .ko-content {
+            display: none !important;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const langParam = urlParams.get('lang');
+
+            let targetLang = 'en';
+            if (langParam === 'ko' || langParam === 'en') {
+                targetLang = langParam;
+            } else {
+                const userLang = navigator.language || navigator.userLanguage;
+                if (userLang.startsWith('ko')) {
+                    targetLang = 'ko';
+                }
+            }
+            document.documentElement.setAttribute('lang', targetLang);
+        });
+    </script>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Korean Content -->
+        <div class="ko-content">
+            <header>
+                <h1>WashFit</h1>
+                <p>개인정보처리방침 (Privacy Policy)</p>
+                <p class="last-updated">최종 수정일: 2026년 5월 29일</p>
+            </header>
+
+            <section>
+                <h2>1. 데이터 처리 원칙</h2>
+                <p>WashFit(이하 "앱")은 사용자의 프라이버시를 최우선으로 설계되었습니다. 앱은 기본적으로 오프라인 상태에서도 핵심 기능을 사용할 수 있도록 지원하며, 소셜 로그인을 연동한 사용자에 한하여 운동 데이터 백업 및 기기 간 동기화, 소셜 공유 기능을 위해 최소한의 데이터를 안전하게 서버에 동기화합니다.</p>
+            </section>
+
+            <section>
+                <h2>2. 데이터 수집 및 보관 방식</h2>
+                <p>본 앱은 서비스 제공을 위해 데이터를 다음과 같은 방식으로 구분하여 처리합니다.</p>
+
+                <div class="data-card">
+                    <h3>A. 로컬 데이터 (기기 내부 저장)</h3>
+                    <p>사용자의 오프라인 사용 편의를 위해 다음 정보는 기기 내 로컬 데이터베이스(SQLite/Drift)에 우선 저장됩니다. 소셜 로그인을 연동하지 않은 경우, 데이터는 서버로 전송되지 않으며 앱 삭제 시 함께 영구 폐기됩니다.</p>
+                    <ul>
+                        <li>운동 기록 세부 정보 (날짜, 시간, 운동 종목, 세트 번호, 무게, 횟수, 거리, 러닝 유형, 메모 등)</li>
+                        <li>사용자 로컬 앱 설정 값</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>B. 클라우드 동기화 데이터 (소셜 로그인 연동 사용자 한정)</h3>
+                    <p>로그인한 사용자의 기기 교체 시 데이터 백업 및 소셜 기능 지원을 위해 Google Firebase Firestore에 안전하게 저장됩니다.</p>
+                    <ul>
+                        <li><strong>프로필 정보:</strong> 이메일 주소, 닉네임, 프로필 이미지 URL, 계정 공개 여부(isPublic), 마지막 운동일(lastWorkoutDate)</li>
+                        <li><strong>동기화된 운동 기록:</strong> 동기화 서버(Firestore)에 저장된 운동 기록 목록</li>
+                        <li><strong>소셜 네트워크 정보:</strong> 사용자가 명시적으로 추가한 즐겨찾기(팔로우) 대상 사용자의 식별자(UID)</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>C. 인앱 구매 및 결제 정보 (프리미엄 기능 이용자 한정)</h3>
+                    <p>본 앱은 결제 유효성 검증을 위해 외부 전문 솔루션인 RevenueCat을 이용합니다.</p>
+                    <ul>
+                        <li><strong>결제 상태 정보:</strong> 프리미엄 권한 부여 여부(isPremium) 및 결제 영수증 상태 정보. 당사는 신용카드 번호 등 민감한 결제 수단 정보를 직접 수집하거나 보유하지 않습니다.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>3. 데이터 보관 기간 및 파기</h2>
+                <p>소셜 연동을 하지 않은 익명 상태의 사용자는 앱 삭제 시 모든 데이터가 즉시 기기에서 영구 삭제됩니다.</p>
+                <p>소셜 계정을 연동한 사용자는 앱 내 설정 메뉴 또는 아래의 탈퇴 요청 메일을 통해 직접 탈퇴를 진행할 수 있습니다. 회원 탈퇴 시 클라우드 서버(Firestore, Storage)에 보관된 사용자 프로필, 운동 동기화 기록 및 모든 식별 정보는 즉시 복구 불가능한 방법으로 영구 파기됩니다.</p>
+            </section>
+
+            <section id="delete-account">
+                <h2>4. 웹(Web)을 통한 계정 삭제 요청</h2>
+                <p>앱을 이미 삭제했거나 직접 앱 내에서 탈퇴가 불가능한 경우, 아래 이메일을 통해 계정 및 데이터 삭제를 요청하실 수 있습니다.</p>
+                <div class="contact-box">
+                    <ul>
+                        <li><strong>요청 방법:</strong> 계정 식별이 가능한 정보(소셜 로그인 시 사용한 이메일 등)를 기재하여 메일 발송</li>
+                        <li><strong>이메일 주소:</strong> <a href="mailto:support@franholdings.cloud?subject=WashFit 계정 삭제 요청">support@franholdings.cloud</a></li>
+                        <li><strong>처리 기간:</strong> 접수 후 영업일 기준 7일 이내 데이터 완전 삭제 및 확인 메일 회신</li>
+                    </ul>
+                    <p style="font-size: 0.85rem; color: #cc4444; margin-top: 10px; font-weight: 600;">
+                        ※ 주의: 계정이 삭제되면 백업된 운동 데이터와 프리미엄 구매 내역 데이터는 즉시 소멸하여 복구가 불가능합니다. 구독 형태의 상품이 있을 시 스토어 계정 설정에서 구독 해지를 별도로 진행하셔야 추가 결제를 방지할 수 있습니다.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>5. 제3자 서비스 제공 및 위탁 (Third-Party Services)</h2>
+                <p>안정적인 클라우드 인프라 제공 및 결제 처리를 위해 신뢰할 수 있는 다음 서비스에 데이터를 위탁 및 연동하고 있습니다.</p>
+                <ul>
+                    <li><strong>Google Firebase (Auth/Firestore/Storage/Analytics):</strong> 소셜 로그인 인증, 클라우드 데이터베이스 백업, 프로필 이미지 저장 및 서비스 사용 통계 수집.</li>
+                    <li><strong>RevenueCat:</strong> 인앱 결제 영수증(Receipt) 검증 및 프리미엄 소장권/멤버십 권한 상태 관리.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>6. 사용자의 권리</h2>
+                <p>사용자는 언제든지 자신의 운동 기록을 편집하거나 삭제할 수 있으며, 프로필 공개 범위(isPublic) 설정을 토대로 소셜 노출 여부를 직접 제어할 수 있습니다. 또한 언제든 계정 탈퇴를 통해 개인정보 처리를 완전히 철회할 수 있습니다.</p>
+            </section>
+
+            <section>
+                <h2>7. 문의처</h2>
+                <div class="contact-box">
+                    <p>개인정보 처리방침, 데이터 파기 및 계정 삭제 요청 등에 관해 문의사항이 있으시면 아래 창구로 연락 주시기 바랍니다.</p>
+                    <p style="margin-top: 10px;"><strong>담당 부서/이메일:</strong> support@franholdings.cloud</p>
+                </div>
+            </section>
+
+            <div class="footer">
+                &copy; 2026 프랜홀딩스. All rights reserved.
+                <br><br>
+                <a href="?lang=en" style="color: var(--text-sub); text-decoration: none; font-weight: 600;">English Version</a>
+            </div>
+        </div>
+
+        <!-- English Content -->
+        <div class="en-content">
+            <header>
+                <h1>WashFit</h1>
+                <p>Privacy Policy</p>
+                <p class="last-updated">Last Updated: May 29, 2026</p>
+            </header>
+
+            <section>
+                <h2>1. Principles of Data Processing</h2>
+                <p>WashFit (referred to as the "App") is designed with user privacy as its top priority. The App is fundamentally built to support core features offline. For users who choose to link their social accounts, the App securely synchronizes minimal data to our servers to enable workout data backups, cross-device synchronization, and social sharing features.</p>
+            </section>
+
+            <section>
+                <h2>2. Data Collection and Storage Methods</h2>
+                <p>This App processes data in the following ways depending on your usage and settings.</p>
+
+                <div class="data-card">
+                    <h3>A. Local Data (Stored on Device)</h3>
+                    <p>For seamless offline usage, the following information is stored in the device's local database (SQLite/Drift). If you do not link a social account, this data is never transmitted to our servers and is permanently deleted when the App is uninstalled.</p>
+                    <ul>
+                        <li>Detailed workout logs (date, time, exercise name, set number, weight, reps, distance, running type, memos, etc.)</li>
+                        <li>User's local app settings</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>B. Cloud Sync Data (Social Login Linked Users Only)</h3>
+                    <p>For users who link their social accounts, the following data is securely stored in Google Firebase Firestore to enable backup and social sharing features.</p>
+                    <ul>
+                        <li><strong>Profile Information:</strong> Email address, nickname, profile image URL, account visibility setting (isPublic), and last workout date (lastWorkoutDate).</li>
+                        <li><strong>Synchronized Workout Logs:</strong> Workout logs backed up to the Firestore server.</li>
+                        <li><strong>Social Network Information:</strong> User IDs (UIDs) of other users whom you explicitly add to your favorites/follow list.</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>C. In-App Purchase and Billing Info (Premium Users Only)</h3>
+                    <p>We utilize RevenueCat, a third-party specialized service, to manage and verify in-app purchases.</p>
+                    <ul>
+                        <li><strong>Purchase Status Information:</strong> Premium entitlement status (isPremium) and billing receipt token. We do not directly collect, process, or store sensitive financial details such as credit card numbers.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>3. Data Retention and Destruction</h2>
+                <p>For anonymous offline users, all local data on the device is permanently deleted when the App is uninstalled.</p>
+                <p>Users who have linked their social accounts can close their accounts through the Settings menu in the App or by sending a request to the email below. Upon account deletion, all user profiles, synchronized workout records, and identification information stored in our cloud servers (Firestore, Storage) will be permanently and irrecoverably destroyed.</p>
+            </section>
+
+            <section id="delete-account-en">
+                <h2>4. Account Deletion Request via Web</h2>
+                <p>If you have uninstalled the App or cannot access the account deletion menu, you can request account and data deletion by email.</p>
+                <div class="contact-box">
+                    <ul>
+                        <li><strong>How to Request:</strong> Send an email containing account identification details (such as the email used for social login).</li>
+                        <li><strong>Email Address:</strong> <a href="mailto:support@franholdings.cloud?subject=WashFit Account Deletion Request">support@franholdings.cloud</a></li>
+                        <li><strong>Processing Time:</strong> Complete data deletion within 7 business days of receipt, with a confirmation email sent back.</li>
+                    </ul>
+                    <p style="font-size: 0.85rem; color: #cc4444; margin-top: 10px; font-weight: 600;">
+                        ※ Note: Once your account is deleted, your backed-up workout data and premium entitlement status are permanently lost and cannot be recovered. If you have active auto-renewing subscriptions, you must cancel them via your store settings to prevent automatic renewals.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>5. Third-Party Services</h2>
+                <p>We outsource and integrate data processing with the following reputable third-party services to ensure stable cloud infrastructure and secure payment validation.</p>
+                <ul>
+                    <li><strong>Google Firebase (Auth/Firestore/Storage/Analytics):</strong> Social login authentication, cloud database backups, profile image storage, and anonymous usage analytics.</li>
+                    <li><strong>RevenueCat:</strong> In-app purchase receipt verification and management of premium pass/membership entitlement status.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>6. User Rights</h2>
+                <p>Users can edit or delete their workout logs at any time. You can also control whether your profile is shown to other users using the publicity setting (isPublic). You have the right to withdraw consent and delete your account at any time.</p>
+            </section>
+
+            <section>
+                <h2>7. Contact Information</h2>
+                <div class="contact-box">
+                    <p>If you have any questions regarding this Privacy Policy, data destruction, or account deletion requests, please contact us:</p>
+                    <p style="margin-top: 10px;"><strong>Email:</strong> support@franholdings.cloud</p>
+                </div>
+            </section>
+
+            <div class="footer">
+                &copy; 2026 Franholdings. All rights reserved.
+                <br><br>
+                <a href="?lang=ko" style="color: var(--text-sub); text-decoration: none; font-weight: 600;">한국어 버전</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
