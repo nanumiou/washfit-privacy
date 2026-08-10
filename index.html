@@ -199,7 +199,7 @@
             <header>
                 <h1>WashFit</h1>
                 <p>개인정보처리방침 (Privacy Policy)</p>
-                <p class="last-updated">최종 수정일: 2026년 5월 29일</p>
+                <p class="last-updated">최종 수정일: 2026년 8월 10일</p>
             </header>
 
             <section>
@@ -213,7 +213,7 @@
 
                 <div class="data-card">
                     <h3>A. 로컬 데이터 (기기 내부 저장)</h3>
-                    <p>사용자의 오프라인 사용 편의를 위해 다음 정보는 기기 내 로컬 데이터베이스(SQLite/Drift)에 우선 저장됩니다. 소셜 로그인을 연동하지 않은 경우, 데이터는 서버로 전송되지 않으며 앱 삭제 시 함께 영구 폐기됩니다.</p>
+                    <p>사용자의 오프라인 사용 편의를 위해 다음 정보는 기기 내 로컬 데이터베이스(SQLite/Drift) 또는 앱 전용 저장공간에 우선 저장됩니다. 소셜 로그인을 연동하지 않은 경우, 해당 데이터는 서버로 전송되지 않으며 앱 삭제 시 앱 전용 저장공간의 데이터는 함께 삭제됩니다. 사용자가 별도로 갤러리에 저장한 파일은 앱 삭제만으로 삭제되지 않을 수 있습니다.</p>
                     <ul>
                         <li>운동 기록 세부 정보 (날짜, 시간, 운동 종목, 세트 번호, 무게, 횟수, 거리, 러닝 유형, 메모 등)</li>
                         <li>사용자 로컬 앱 설정 값</li>
@@ -237,12 +237,30 @@
                         <li><strong>결제 상태 정보:</strong> 프리미엄 권한 부여 여부(isPremium) 및 결제 영수증 상태 정보. 당사는 신용카드 번호 등 민감한 결제 수단 정보를 직접 수집하거나 보유하지 않습니다.</li>
                     </ul>
                 </div>
+
+                <div class="data-card">
+                    <h3>D. 운동 분석 화면 녹화 및 오디오</h3>
+                    <p>사용자가 자세 분석 화면에서 REC 버튼을 눌러 녹화를 시작한 경우, 운동 분석 화면의 영상과 녹화 중 발생한 오디오가 운동 영상 파일로 저장될 수 있습니다.</p>
+                    <ul>
+                        <li><strong>Android:</strong> 녹화 기능을 위해 마이크 권한을 요청하며, 녹화 중 기기 주변의 소리가 영상에 포함될 수 있습니다.</li>
+                        <li><strong>iOS:</strong> ReplayKit을 이용해 앱 화면과 플랫폼에서 제공하는 오디오를 녹화하며, 이 기능을 위해 별도의 마이크 권한을 요청하지 않습니다.</li>
+                        <li><strong>저장 위치:</strong> 녹화 영상과 운동 이벤트 메타데이터는 우선 기기 내부의 앱 전용 저장공간에 저장됩니다.</li>
+                        <li><strong>자동 전송 여부:</strong> 녹화 영상은 당사 서버로 자동 업로드되지 않습니다.</li>
+                        <li><strong>사용자 선택에 따른 전달:</strong> 사용자가 갤러리 저장 또는 공유 기능을 직접 선택한 경우에만 기기 운영체제 또는 사용자가 선택한 외부 앱으로 전달될 수 있습니다. 외부 앱의 데이터 처리에는 해당 외부 앱의 개인정보처리방침이 적용됩니다.</li>
+                        <li><strong>보관 기간:</strong> 앱 전용 저장공간의 원본 영상은 저장공간 정책에 따라 최근 영상 중심으로 보관되며, 사용자가 앱에서 삭제할 수 있습니다.</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>E. 카메라 및 자세 분석 데이터</h3>
+                    <p>앱은 운동 자세 분석을 위해 카메라 영상을 실시간으로 처리합니다. 자세 분석 과정에서 생성되는 운동 기록 및 관련 이미지·스냅샷은 기능에 따라 기기 내에 저장되거나 사용자가 선택한 공유 기능을 통해 외부 앱으로 전달될 수 있습니다.</p>
+                </div>
             </section>
 
             <section>
                 <h2>3. 데이터 보관 기간 및 파기</h2>
-                <p>소셜 연동을 하지 않은 익명 상태의 사용자는 앱 삭제 시 모든 데이터가 즉시 기기에서 영구 삭제됩니다.</p>
-                <p>소셜 계정을 연동한 사용자는 앱 내 설정 메뉴 또는 아래의 탈퇴 요청 메일을 통해 직접 탈퇴를 진행할 수 있습니다. 회원 탈퇴 시 클라우드 서버(Firestore, Storage)에 보관된 사용자 프로필, 운동 동기화 기록 및 모든 식별 정보는 즉시 복구 불가능한 방법으로 영구 파기됩니다.</p>
+                <p>소셜 연동을 하지 않은 익명 상태의 사용자는 앱 삭제 시 앱 전용 저장공간에 보관된 데이터가 기기에서 영구 삭제됩니다. 단, 사용자가 갤러리 등 공용 저장공간에 별도로 저장하거나 외부 앱으로 공유한 파일은 해당 저장공간 또는 외부 앱에서 직접 삭제해야 합니다.</p>
+                <p>소셜 계정을 연동한 사용자는 앱 내 설정 메뉴 또는 아래의 탈퇴 요청 메일을 통해 직접 탈퇴를 진행할 수 있습니다. 회원 탈퇴 시 클라우드 서버(Firestore, Storage)에 보관된 사용자 프로필, 운동 동기화 기록 및 모든 식별 정보는 즉시 복구 불가능한 방법으로 영구 파기됩니다. 앱 전용 저장공간의 녹화 영상도 함께 삭제되지만, 사용자가 갤러리나 외부 앱에 별도로 저장한 사본은 해당 서비스의 삭제 절차를 따라야 합니다.</p>
             </section>
 
             <section id="delete-account">
@@ -294,7 +312,7 @@
             <header>
                 <h1>WashFit</h1>
                 <p>Privacy Policy</p>
-                <p class="last-updated">Last Updated: May 29, 2026</p>
+                <p class="last-updated">Last Updated: August 10, 2026</p>
             </header>
 
             <section>
@@ -308,7 +326,7 @@
 
                 <div class="data-card">
                     <h3>A. Local Data (Stored on Device)</h3>
-                    <p>For seamless offline usage, the following information is stored in the device's local database (SQLite/Drift). If you do not link a social account, this data is never transmitted to our servers and is permanently deleted when the App is uninstalled.</p>
+                    <p>For seamless offline usage, the following information is stored in the device's local database (SQLite/Drift) or app-specific storage. If you do not link a social account, this data is not transmitted to our servers and app-specific data is deleted when the App is uninstalled. Files separately saved to the device gallery may remain after the App is uninstalled and must be deleted by the user.</p>
                     <ul>
                         <li>Detailed workout logs (date, time, exercise name, set number, weight, reps, distance, running type, memos, etc.)</li>
                         <li>User's local app settings</li>
@@ -332,12 +350,30 @@
                         <li><strong>Purchase Status Information:</strong> Premium entitlement status (isPremium) and billing receipt token. We do not directly collect, process, or store sensitive financial details such as credit card numbers.</li>
                     </ul>
                 </div>
+
+                <div class="data-card">
+                    <h3>D. Workout Analysis Screen Recording and Audio</h3>
+                    <p>When a user taps the REC button on the posture-analysis screen, the video of the workout analysis screen and audio captured during the recording may be saved as a workout video.</p>
+                    <ul>
+                        <li><strong>Android:</strong> The App requests microphone permission for recording, and sounds from the device surroundings may be included in the video while recording.</li>
+                        <li><strong>iOS:</strong> The App uses ReplayKit to record the app screen and audio provided by the platform. The App does not request a separate microphone permission for this feature.</li>
+                        <li><strong>Storage:</strong> Recorded videos and workout-event metadata are initially stored in the App's private storage on the device.</li>
+                        <li><strong>Automatic transmission:</strong> Recorded videos are not automatically uploaded to our servers.</li>
+                        <li><strong>User-initiated sharing:</strong> If the user chooses to save a video to the gallery or share it, the video may be transferred to the device operating system or an external app selected by the user. The external app's privacy policy applies to its handling of the shared file.</li>
+                        <li><strong>Retention:</strong> Original videos in App-specific storage are retained according to the storage policy, with recent videos kept for access in the App. Users can delete them in the App.</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>E. Camera and Posture Analysis Data</h3>
+                    <p>The App processes camera footage in real time to analyze exercise posture. Workout records and related images or snapshots generated during posture analysis may be stored on the device or transferred to an external app when the user chooses to use a sharing feature.</p>
+                </div>
             </section>
 
             <section>
                 <h2>3. Data Retention and Destruction</h2>
-                <p>For anonymous offline users, all local data on the device is permanently deleted when the App is uninstalled.</p>
-                <p>Users who have linked their social accounts can close their accounts through the Settings menu in the App or by sending a request to the email below. Upon account deletion, all user profiles, synchronized workout records, and identification information stored in our cloud servers (Firestore, Storage) will be permanently and irrecoverably destroyed.</p>
+                <p>For anonymous offline users, all data stored in the App's private storage is permanently deleted from the device when the App is uninstalled. However, files separately saved to the device gallery or shared with an external app must be deleted from that storage or app by the user.</p>
+                <p>Users who have linked their social accounts can close their accounts through the Settings menu in the App or by sending a request to the email below. Upon account deletion, all user profiles, synchronized workout records, and identification information stored in our cloud servers (Firestore, Storage) will be permanently and irrecoverably destroyed. Recorded videos in the App's private storage will also be deleted, but copies separately saved to the gallery or an external app are subject to that service's deletion process.</p>
             </section>
 
             <section id="delete-account-en">
