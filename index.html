@@ -199,7 +199,7 @@
             <header>
                 <h1>WashFit</h1>
                 <p>개인정보처리방침 (Privacy Policy)</p>
-                <p class="last-updated">최종 수정일: 2026년 8월 10일</p>
+                <p class="last-updated">최종 수정일: 2026년 9월 25일</p>
             </header>
 
             <section>
@@ -255,6 +255,25 @@
                     <h3>E. 카메라 및 자세 분석 데이터</h3>
                     <p>앱은 운동 자세 분석을 위해 카메라 영상을 실시간으로 처리합니다. 자세 분석 과정에서 생성되는 운동 기록 및 관련 이미지·스냅샷은 기능에 따라 기기 내에 저장되거나 사용자가 선택한 공유 기능을 통해 외부 앱으로 전달될 수 있습니다.</p>
                 </div>
+
+                <div class="data-card">
+                    <h3>F. AI 식단 분석 및 음식 사진 데이터</h3>
+                    <p>사용자가 식단 기록 및 영양 분석을 위해 촬영하거나 갤러리에서 선택한 음식 사진은 칼로리 및 영양소(탄수화물, 단백질, 지방 등) 분석을 위해 AI 분석 엔진(OpenAI API / Google Gemini API)으로 안전하게 전송되어 일시 처리됩니다.</p>
+                    <ul>
+                        <li><strong>처리 목적:</strong> 사진 내 음식 종류 식별, 분량 추정, 칼로리 및 3대 영양소 수치 계산.</li>
+                        <li><strong>보관 및 소멸:</strong> 전송된 이미지는 영양 분석 완료 즉시 AI 서버 메모리에서 파기되며, AI 모델 학습에 사용되지 않습니다. 분석된 영양 결과 데이터는 사용자의 기기 내부 로컬 저장소에 저장됩니다.</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>G. 광고 식별자 및 광고 데이터 (Google AdMob)</h3>
+                    <p>무료 사용자 대상 서비스 유지 및 보상형 혜택 제공을 위해 Google Mobile Ads(AdMob)를 통한 인앱 광고(배너 및 보상형 동영상)가 게재됩니다.</p>
+                    <ul>
+                        <li><strong>수집 항목:</strong> 광고 식별자(iOS IDFA, Android GAID), 기기 식별자 및 모델명, OS 버전, IP 주소(대략적 위치 추정용), 광고 노출 및 클릭 상호작용 데이터.</li>
+                        <li><strong>이용 목적:</strong> 맞춤형 및 일반 광고 게재, 광고 성과 측정, 부정 클릭 및 무효 트래픽 방지.</li>
+                        <li><strong>사용자 제어 및 추적 거부:</strong> iOS 사용자의 경우 앱 실행 시 앱 추적 투명성(ATT) 권한 요청 팝업을 통해 추적을 거부할 수 있습니다. 또한 기기 시스템 설정(iOS: 설정 > 개인정보 보호 및 보안 > 추적, Android: 설정 > Google > 광고)을 통해 언제든지 맞춤형 광고 수신을 거부하거나 광고 ID를 재설정할 수 있습니다.</li>
+                    </ul>
+                </div>
             </section>
 
             <section>
@@ -280,16 +299,18 @@
 
             <section>
                 <h2>5. 제3자 서비스 제공 및 위탁 (Third-Party Services)</h2>
-                <p>안정적인 클라우드 인프라 제공 및 결제 처리를 위해 신뢰할 수 있는 다음 서비스에 데이터를 위탁 및 연동하고 있습니다.</p>
+                <p>안정적인 클라우드 인프라 제공, 결제 처리, AI 분석 및 광고 서비스 제공을 위해 신뢰할 수 있는 다음 서비스에 데이터를 위탁 및 연동하고 있습니다.</p>
                 <ul>
                     <li><strong>Google Firebase (Auth/Firestore/Storage/Analytics):</strong> 소셜 로그인 인증, 클라우드 데이터베이스 백업, 프로필 이미지 저장 및 서비스 사용 통계 수집.</li>
                     <li><strong>RevenueCat:</strong> 인앱 결제 영수증(Receipt) 검증 및 프리미엄 소장권/멤버십 권한 상태 관리.</li>
+                    <li><strong>Google Mobile Ads (AdMob):</strong> 인앱 배너 및 보상형 동영상 광고 송출, 광고 성과 측정 및 부정 트래픽 방지 (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>).</li>
+                    <li><strong>AI 분석 엔진 (OpenAI / Google Gemini):</strong> 사용자가 요청한 식단 음식 사진의 칼로리 및 영양 성분 분석을 위한 일시적 이미지 처리.</li>
                 </ul>
             </section>
 
             <section>
                 <h2>6. 사용자의 권리</h2>
-                <p>사용자는 언제든지 자신의 운동 기록을 편집하거나 삭제할 수 있으며, 프로필 공개 범위(isPublic) 설정을 토대로 소셜 노출 여부를 직접 제어할 수 있습니다. 또한 언제든 계정 탈퇴를 통해 개인정보 처리를 완전히 철회할 수 있습니다.</p>
+                <p>사용자는 언제든지 자신의 운동 및 식단 기록을 편집하거나 삭제할 수 있으며, 프로필 공개 범위(isPublic) 설정을 토대로 소셜 노출 여부를 직접 제어할 수 있습니다. 또한 언제든 계정 탈퇴를 통해 개인정보 처리를 완전히 철회할 수 있습니다.</p>
             </section>
 
             <section>
@@ -312,7 +333,7 @@
             <header>
                 <h1>WashFit</h1>
                 <p>Privacy Policy</p>
-                <p class="last-updated">Last Updated: August 10, 2026</p>
+                <p class="last-updated">Last Updated: September 25, 2026</p>
             </header>
 
             <section>
@@ -368,6 +389,25 @@
                     <h3>E. Camera and Posture Analysis Data</h3>
                     <p>The App processes camera footage in real time to analyze exercise posture. Workout records and related images or snapshots generated during posture analysis may be stored on the device or transferred to an external app when the user chooses to use a sharing feature.</p>
                 </div>
+
+                <div class="data-card">
+                    <h3>F. AI Diet Analysis and Meal Photo Data</h3>
+                    <p>Meal photos captured or selected by users for dietary logging and nutrition analysis are securely transmitted to and temporarily processed by third-party AI analysis engines (OpenAI API / Google Gemini API) to identify food items, estimate portion sizes, and calculate calories and macronutrients (carbohydrates, proteins, fats).</p>
+                    <ul>
+                        <li><strong>Processing Purpose:</strong> Automated recognition of food items, portion estimation, and nutritional value calculations.</li>
+                        <li><strong>Retention:</strong> Transmitted meal images are discarded from memory immediately after analysis is complete and are never used to train AI models. Analyzed nutrition records are stored locally on your device.</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h3>G. Advertising Identifiers and Ad Data (Google AdMob)</h3>
+                    <p>To support our free tier services and provide reward-based perks, the App displays in-app banner and rewarded video advertisements via Google Mobile Ads (AdMob).</p>
+                    <ul>
+                        <li><strong>Collected Information:</strong> Advertising identifiers (iOS IDFA, Android GAID), device identifier and model, OS version, IP address (for coarse geolocation), and ad impression/interaction metrics.</li>
+                        <li><strong>Purpose of Use:</strong> Delivering personalized and non-personalized advertisements, ad performance measurement, and fraud/invalid traffic prevention.</li>
+                        <li><strong>User Control & Opt-Out:</strong> iOS users can refuse tracking via the App Tracking Transparency (ATT) prompt upon launching the app. You can also opt out of personalized advertising or reset your advertising ID anytime via device settings (iOS: Settings > Privacy & Security > Tracking; Android: Settings > Google > Ads).</li>
+                    </ul>
+                </div>
             </section>
 
             <section>
@@ -393,16 +433,18 @@
 
             <section>
                 <h2>5. Third-Party Services</h2>
-                <p>We outsource and integrate data processing with the following reputable third-party services to ensure stable cloud infrastructure and secure payment validation.</p>
+                <p>We outsource and integrate data processing with the following reputable third-party services to ensure stable cloud infrastructure, secure payment validation, AI nutritional analysis, and ad serving.</p>
                 <ul>
                     <li><strong>Google Firebase (Auth/Firestore/Storage/Analytics):</strong> Social login authentication, cloud database backups, profile image storage, and anonymous usage analytics.</li>
                     <li><strong>RevenueCat:</strong> In-app purchase receipt verification and management of premium pass/membership entitlement status.</li>
+                    <li><strong>Google Mobile Ads (AdMob):</strong> In-app banner and rewarded video ad serving, performance analytics, and invalid traffic prevention (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>).</li>
+                    <li><strong>AI Analysis Engines (OpenAI / Google Gemini):</strong> Temporary image processing for user-requested meal photo nutritional analysis.</li>
                 </ul>
             </section>
 
             <section>
                 <h2>6. User Rights</h2>
-                <p>Users can edit or delete their workout logs at any time. You can also control whether your profile is shown to other users using the publicity setting (isPublic). You have the right to withdraw consent and delete your account at any time.</p>
+                <p>Users can edit or delete their workout and diet logs at any time. You can also control whether your profile is shown to other users using the publicity setting (isPublic). You have the right to withdraw consent and delete your account at any time.</p>
             </section>
 
             <section>
